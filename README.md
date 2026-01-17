@@ -1,4 +1,4 @@
-# 🧠💰 NeuroWealth
+# 🧠💰 Budget Tracker
 
 **Your Smartest Finance Companion** – NeuroWealth is an advanced AI-powered finance platform that helps users seamlessly manage their money, track budgets, analyze spending, and automate financial insights, all in one sleek, intelligent dashboard.
 
